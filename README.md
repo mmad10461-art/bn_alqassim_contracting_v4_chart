@@ -1,0 +1,1 @@
+# bn_alqassim_contracting_v4_chart
